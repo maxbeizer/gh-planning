@@ -1,5 +1,8 @@
 # gh-planning
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+
 Your project board, in your terminal.
 
 ## Why gh-planning?
